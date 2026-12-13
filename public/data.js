@@ -52,7 +52,7 @@
     FRAGA: 'Vad ska stå i stället för frågetecknet, så att vågen står rakt?',
     INTRO: [
       'Nivå ett. Båda skålarna ska väga lika mycket. Vad ska stå i stället för frågetecknet?',
-      'Nivå två. Nu står det räkneord på båda sidor. Gör så att vågen står rakt.',
+      'Nivå två. Nu står det en uträkning på båda sidor. Gör så att vågen står rakt.',
       'Nivå tre. Frågetecknet kan stå var som helst. Gör så att båda sidor väger lika.'
     ],
     SLUT: 'Alla nivåer är klara! Du kan likhetstecknet.',

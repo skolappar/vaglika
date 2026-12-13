@@ -1,6 +1,5 @@
 window.__ROST = {
- "Nivå ett. Båda skålarna ska väga lika mycket. Vad ska stå i stället för frågetecknet?": "58460b4d9a",
- "Nivå två. Nu står det räkneord på båda sidor. Gör så att vågen står rakt.": "77000727d9",
+ "Nivå ett. Båda skålarna ska väga lika mycket. Vad ska stå i stället för frågetecknet?": "58460b4d9a", "Nivå två. Nu står det en uträkning på båda sidor. Gör så att vågen står rakt.": "16eb67725d",
  "Nivå tre. Frågetecknet kan stå var som helst. Gör så att båda sidor väger lika.": "02a973fc00",
  "Nivå ett är klar!": "0551c07e47",
  "Nivå två är klar!": "c636923acd",
